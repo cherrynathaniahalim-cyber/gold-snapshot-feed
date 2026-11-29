@@ -1,8 +1,8 @@
 {
-  "generated_at_utc": "2026-11-29T23:08:18.929736+00:00",
+  "generated_at_utc": "2026-11-29T23:45:02.949531+00:00",
   "symbol": "XAUUSD",
-  "bid": 3667.54,
-  "ask": 3667.99,
+  "bid": 3689.13,
+  "ask": 3689.58,
   "spread": 0.45,
   "timeframes": {
     "D1": {
@@ -183,62 +183,62 @@
       ]
     },
     "M15": {
-      "close": 3641.01,
-      "ema21": 3640.69468,
-      "ema50": 3641.06805,
-      "ema200": 3606.48488,
-      "rsi": 49.17,
-      "rsi_status": "Neutral",
-      "stoch_k": 69.05,
-      "stoch_d": 75.64,
-      "stoch_status": "Neutral",
-      "atr": 10.34393,
-      "regime": "MIXED",
+      "close": 3689.38,
+      "ema21": 3652.0346,
+      "ema50": 3646.14782,
+      "ema200": 3608.85932,
+      "rsi": 68.75,
+      "rsi_status": "Bullish",
+      "stoch_k": 86.91,
+      "stoch_d": 77.08,
+      "stoch_status": "Overbought",
+      "atr": 13.3991,
+      "regime": "BULL",
       "bb": {
-        "upper": 3649.13734,
-        "middle": 3635.239,
-        "lower": 3621.34066,
-        "pct_b": 0.708,
-        "squeeze": true,
-        "width_pct": 0.00765,
-        "touch_upper": false,
+        "upper": 3681.73421,
+        "middle": 3642.0695,
+        "lower": 3602.40479,
+        "pct_b": 1.096,
+        "squeeze": false,
+        "width_pct": 0.02178,
+        "touch_upper": true,
         "touch_lower": false
       },
       "macd": {
-        "macd": -3.119726,
-        "signal": -5.411826,
-        "hist": 2.292099,
+        "macd": 6.631728,
+        "signal": -0.847462,
+        "hist": 7.479189,
         "cross": null,
         "above": true
       },
       "fib": {
-        "swing_h": 3685.28,
+        "swing_h": 3703.2,
         "swing_l": 3557.6,
         "levels": {
-          "23.6": 3655.14752,
-          "38.2": 3636.50624,
-          "50.0": 3621.44,
-          "61.8": 3606.37376,
-          "78.6": 3584.92352
+          "23.6": 3668.8384,
+          "38.2": 3647.5808,
+          "50.0": 3630.4,
+          "61.8": 3613.2192,
+          "78.6": 3588.7584
         },
-        "nearest": "38.2",
-        "nearest_price": 3636.50624,
-        "nearest_dist_pct": 0.00124,
-        "near_fib": true
+        "nearest": "23.6",
+        "nearest_price": 3668.8384,
+        "nearest_dist_pct": 0.00557,
+        "near_fib": false
       },
       "pattern": {
         "pattern": null,
         "direction": null
       },
-      "ema_cross": null,
+      "ema_cross": "GOLDEN",
       "rsi_div": null,
       "atr_regime": {
-        "regime": "LOW",
-        "pct": 0.284
+        "regime": "NORMAL",
+        "pct": 0.363
       },
       "sr": [
-        3646.64,
-        3632.0
+        3744.7207,
+        3646.64
       ]
     }
   },
