@@ -1,36 +1,36 @@
 {
-  "generated_at_utc": "2026-12-16T23:45:02.652352+00:00",
+  "generated_at_utc": "2026-12-17T23:45:02.671172+00:00",
   "symbol": "XAUUSD",
-  "bid": 3664.09,
-  "ask": 3664.54,
+  "bid": 3692.74,
+  "ask": 3693.19,
   "spread": 0.45,
   "timeframes": {
     "D1": {
-      "close": 3656.86,
-      "ema21": 3733.73959,
-      "ema50": 3862.52344,
-      "ema200": 4131.39212,
-      "rsi": 42.97,
-      "rsi_status": "Bearish",
-      "stoch_k": 20.02,
-      "stoch_d": 24.31,
-      "stoch_status": "Oversold",
-      "atr": 104.51706,
+      "close": 3694.48,
+      "ema21": 3730.17053,
+      "ema50": 3855.9335,
+      "ema200": 4127.04262,
+      "rsi": 45.76,
+      "rsi_status": "Neutral",
+      "stoch_k": 36.41,
+      "stoch_d": 28.0,
+      "stoch_status": "Neutral",
+      "atr": 101.7987,
       "regime": "BEAR",
       "bb": {
-        "upper": 3830.30233,
-        "middle": 3668.7155,
-        "lower": 3507.12867,
-        "pct_b": 0.463,
+        "upper": 3832.83697,
+        "middle": 3672.2685,
+        "lower": 3511.70003,
+        "pct_b": 0.569,
         "squeeze": false,
-        "width_pct": 0.08809,
+        "width_pct": 0.08745,
         "touch_upper": false,
         "touch_lower": false
       },
       "macd": {
-        "macd": -48.169063,
-        "signal": -61.445976,
-        "hist": 13.276913,
+        "macd": -45.602816,
+        "signal": -58.277344,
+        "hist": 12.674528,
         "cross": null,
         "above": true
       },
@@ -46,8 +46,8 @@
         },
         "nearest": "78.6",
         "nearest_price": 3698.37428,
-        "nearest_dist_pct": 0.01135,
-        "near_fib": false
+        "nearest_dist_pct": 0.00105,
+        "near_fib": true
       },
       "pattern": {
         "pattern": null,
@@ -57,41 +57,41 @@
       "rsi_div": null,
       "atr_regime": {
         "regime": "HIGH",
-        "pct": 2.858
+        "pct": 2.755
       },
       "sr": [
-        3711.7129,
+        3749.8972,
         2048.34
       ]
     },
     "H4": {
-      "close": 3656.86,
-      "ema21": 3684.69089,
-      "ema50": 3700.48981,
-      "ema200": 3783.07296,
-      "rsi": 43.81,
-      "rsi_status": "Bearish",
-      "stoch_k": 26.51,
-      "stoch_d": 20.83,
-      "stoch_status": "Neutral",
-      "atr": 38.23036,
+      "close": 3694.48,
+      "ema21": 3685.22009,
+      "ema50": 3697.1732,
+      "ema200": 3778.61199,
+      "rsi": 51.17,
+      "rsi_status": "Neutral",
+      "stoch_k": 75.34,
+      "stoch_d": 81.36,
+      "stoch_status": "Overbought",
+      "atr": 34.3184,
       "regime": "BEAR",
       "bb": {
-        "upper": 3741.47516,
-        "middle": 3686.177,
-        "lower": 3630.87884,
-        "pct_b": 0.235,
+        "upper": 3723.5554,
+        "middle": 3678.0645,
+        "lower": 3632.5736,
+        "pct_b": 0.68,
         "squeeze": false,
-        "width_pct": 0.03,
+        "width_pct": 0.02474,
         "touch_upper": false,
         "touch_lower": false
       },
       "macd": {
-        "macd": -19.038415,
-        "signal": -14.911253,
-        "hist": -4.127162,
+        "macd": -7.187686,
+        "signal": -12.351562,
+        "hist": 5.163875,
         "cross": null,
-        "above": false
+        "above": true
       },
       "fib": {
         "swing_h": 3854.01,
@@ -103,68 +103,9 @@
           "61.8": 3589.86444,
           "78.6": 3518.05788
         },
-        "nearest": "50.0",
-        "nearest_price": 3640.3,
-        "nearest_dist_pct": 0.00453,
-        "near_fib": false
-      },
-      "pattern": {
-        "pattern": "Bullish Engulfing",
-        "direction": "BUY"
-      },
-      "ema_cross": null,
-      "rsi_div": null,
-      "atr_regime": {
-        "regime": "HIGH",
-        "pct": 1.045
-      },
-      "sr": [
-        4073.41,
-        3602.0071
-      ]
-    },
-    "H1": {
-      "close": 3656.86,
-      "ema21": 3657.39031,
-      "ema50": 3674.7838,
-      "ema200": 3701.51486,
-      "rsi": 47.61,
-      "rsi_status": "Neutral",
-      "stoch_k": 95.24,
-      "stoch_d": 79.11,
-      "stoch_status": "Overbought",
-      "atr": 16.57416,
-      "regime": "BEAR",
-      "bb": {
-        "upper": 3701.97971,
-        "middle": 3657.9195,
-        "lower": 3613.85929,
-        "pct_b": 0.488,
-        "squeeze": false,
-        "width_pct": 0.02409,
-        "touch_upper": false,
-        "touch_lower": false
-      },
-      "macd": {
-        "macd": -12.158961,
-        "signal": -13.558117,
-        "hist": 1.399155,
-        "cross": "BULL",
-        "above": true
-      },
-      "fib": {
-        "swing_h": 3795.63,
-        "swing_l": 3613.49,
-        "levels": {
-          "23.6": 3752.64496,
-          "38.2": 3726.05252,
-          "50.0": 3704.56,
-          "61.8": 3683.06748,
-          "78.6": 3652.46796
-        },
-        "nearest": "78.6",
-        "nearest_price": 3652.46796,
-        "nearest_dist_pct": 0.0012,
+        "nearest": "38.2",
+        "nearest_price": 3690.73556,
+        "nearest_dist_pct": 0.00101,
         "near_fib": true
       },
       "pattern": {
@@ -174,56 +115,56 @@
       "ema_cross": null,
       "rsi_div": null,
       "atr_regime": {
-        "regime": "NORMAL",
-        "pct": 0.453
+        "regime": "HIGH",
+        "pct": 0.929
       },
       "sr": [
-        3660.96,
-        3646.5
+        4073.41,
+        3639.0628
       ]
     },
-    "M15": {
-      "close": 3664.71,
-      "ema21": 3650.96821,
-      "ema50": 3650.04074,
-      "ema200": 3673.61549,
-      "rsi": 61.84,
+    "H1": {
+      "close": 3694.48,
+      "ema21": 3685.30322,
+      "ema50": 3680.83901,
+      "ema200": 3696.86788,
+      "rsi": 56.21,
       "rsi_status": "Bullish",
-      "stoch_k": 68.88,
-      "stoch_d": 77.96,
+      "stoch_k": 66.3,
+      "stoch_d": 79.09,
       "stoch_status": "Neutral",
-      "atr": 8.2633,
+      "atr": 15.10903,
       "regime": "MIXED",
       "bb": {
-        "upper": 3677.00855,
-        "middle": 3646.615,
-        "lower": 3616.22145,
-        "pct_b": 0.798,
+        "upper": 3711.38883,
+        "middle": 3684.7225,
+        "lower": 3658.05617,
+        "pct_b": 0.683,
         "squeeze": true,
-        "width_pct": 0.01667,
+        "width_pct": 0.01447,
         "touch_upper": false,
         "touch_lower": false
       },
       "macd": {
-        "macd": 7.53188,
-        "signal": 4.780074,
-        "hist": 2.751806,
+        "macd": 9.066609,
+        "signal": 6.411121,
+        "hist": 2.655488,
         "cross": null,
         "above": true
       },
       "fib": {
-        "swing_h": 3711.86,
+        "swing_h": 3747.56,
         "swing_l": 3613.49,
         "levels": {
-          "23.6": 3688.64468,
-          "38.2": 3674.28266,
-          "50.0": 3662.675,
-          "61.8": 3651.06734,
-          "78.6": 3634.54118
+          "23.6": 3715.91948,
+          "38.2": 3696.34526,
+          "50.0": 3680.525,
+          "61.8": 3664.70474,
+          "78.6": 3642.18098
         },
-        "nearest": "50.0",
-        "nearest_price": 3662.675,
-        "nearest_dist_pct": 0.00056,
+        "nearest": "38.2",
+        "nearest_price": 3696.34526,
+        "nearest_dist_pct": 0.0005,
         "near_fib": true
       },
       "pattern": {
@@ -233,36 +174,95 @@
       "ema_cross": "GOLDEN",
       "rsi_div": null,
       "atr_regime": {
-        "regime": "LOW",
-        "pct": 0.225
+        "regime": "NORMAL",
+        "pct": 0.409
       },
       "sr": [
-        3699.98,
-        3609.73935
+        3749.8972,
+        3679.76
+      ]
+    },
+    "M15": {
+      "close": 3693.4,
+      "ema21": 3697.63469,
+      "ema50": 3691.41605,
+      "ema200": 3678.52055,
+      "rsi": 46.58,
+      "rsi_status": "Neutral",
+      "stoch_k": 21.78,
+      "stoch_d": 12.45,
+      "stoch_status": "Oversold",
+      "atr": 6.87782,
+      "regime": "BULL",
+      "bb": {
+        "upper": 3720.40088,
+        "middle": 3704.3475,
+        "lower": 3688.29412,
+        "pct_b": 0.159,
+        "squeeze": true,
+        "width_pct": 0.00867,
+        "touch_upper": false,
+        "touch_lower": false
+      },
+      "macd": {
+        "macd": 0.71391,
+        "signal": 3.657727,
+        "hist": -2.943816,
+        "cross": null,
+        "above": false
+      },
+      "fib": {
+        "swing_h": 3719.23,
+        "swing_l": 3648.35,
+        "levels": {
+          "23.6": 3702.50232,
+          "38.2": 3692.15384,
+          "50.0": 3683.79,
+          "61.8": 3675.42616,
+          "78.6": 3663.51832
+        },
+        "nearest": "38.2",
+        "nearest_price": 3692.15384,
+        "nearest_dist_pct": 0.00034,
+        "near_fib": true
+      },
+      "pattern": {
+        "pattern": null,
+        "direction": null
+      },
+      "ema_cross": null,
+      "rsi_div": null,
+      "atr_regime": {
+        "regime": "LOW",
+        "pct": 0.186
+      },
+      "sr": [
+        3700.51,
+        3684.72
       ]
     }
   },
   "markov_d1": {
     "regime": "BEAR",
     "longrun": {
-      "BULL": 72.3,
-      "BEAR": 15.7,
-      "SIDE": 12.0
+      "BULL": 72.8,
+      "BEAR": 13.6,
+      "SIDE": 13.6
     },
     "next": {
-      "BULL": 29,
-      "BEAR": 43,
-      "SIDE": 29
+      "BULL": 33,
+      "BEAR": 50,
+      "SIDE": 17
     },
     "dominant": "BULL",
     "stickiness": {
       "BULL": 91.4,
-      "BEAR": 42.9,
-      "SIDE": 28.6
+      "BEAR": 50.0,
+      "SIDE": 37.5
     },
     "stickiness_legacy": {
-      "BULL": 99.0,
-      "BEAR": 95.8,
+      "BULL": 98.9,
+      "BEAR": 94.6,
       "SIDE": 85.6
     }
   },
